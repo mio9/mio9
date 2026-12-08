@@ -10,6 +10,7 @@ Software engineer, full stack, music producer at the same time. That filled up m
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
 [![](https://img.shields.io/twitter/follow/mio9_sh?style=social)](https://twitter.com/mio9_sh))
 [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCU5-HW3G5U2ztQloUsu6qgQ?style=social)](https://www.youtube.com/channel/UCU5-HW3G5U2ztQloUsu6qgQ)
+[![Certified AI Slop Pro Max](https://narusenia.github.io/ai-slop-badge/badges/ai-slop-deluxe-clean.svg)](https://narusenia.github.io/ai-slop-badge/)
 
 I make loud music
 
