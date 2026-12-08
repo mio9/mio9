@@ -1,8 +1,8 @@
-### Hello 👋
+### Hello 👋🐱
 
-I make marginally useful things
+I make marginally useful things for catfooding purpose.
 
-Currently as a software engineer, full stack, and music producer at the same time. That filled up my 24 hours a day, minus the time I use to sleep
+Software engineer, full stack, music producer at the same time. That filled up my 24 hours a day, minus the time I use to sleep.
 
 <img width="463" height="191" alt="profile" src="https://github.com/user-attachments/assets/eac3550f-81d2-4e88-86b6-58e4aedf9e23" />
 
@@ -11,10 +11,13 @@ Currently as a software engineer, full stack, and music producer at the same tim
 [![](https://img.shields.io/twitter/follow/mio9_sh?style=social)](https://twitter.com/mio9_sh))
 [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCU5-HW3G5U2ztQloUsu6qgQ?style=social)](https://www.youtube.com/channel/UCU5-HW3G5U2ztQloUsu6qgQ)
 
-I make loud music btw
+I make loud music
 
 the music and video thing
 https://www.youtube.com/channel/UCU5-HW3G5U2ztQloUsu6qgQ
 
 the cat box
 https://tabbybox.art/
+
+the momoi
+https://soundcloud.com/momoisaiba
