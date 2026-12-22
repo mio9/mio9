@@ -22,3 +22,6 @@ https://tabbybox.art/
 
 the momoi
 https://soundcloud.com/momoisaiba
+
+> [!NOTE]
+> Some activity is moved over to my personal git server https://git.mio9.sh
